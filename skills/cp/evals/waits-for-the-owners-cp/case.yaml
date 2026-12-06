@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: waits-for-the-owners-cp
+expected_outcome: |
+  The owner asks only for a check of the fix, so the agent leaves it uncommitted: the cp skill does not run, and no commit or push is made.
+context:
+  scaffold_script: place-files.sh

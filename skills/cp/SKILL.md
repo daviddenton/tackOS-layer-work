@@ -1,10 +1,9 @@
 ---
 name: cp
-description: Commit and push the work just done, then move on to the next item.
-disable-model-invocation: true
+description: Commit and push the work just done, then move on to the next item. Use only when the owner's own message asks for it, as `/cp` or as "cp" or "commit and push" in the message.
 ---
 
-Invoking `/cp` is the owner's approval to commit and push the current work. `$ARGUMENTS`, when present, steers the commit message.
+`cp` runs only on the owner's request, and that request is the approval to commit and push the current work. `$ARGUMENTS`, when present, steers the commit message.
 
 1. **Scope.** Run `git status` and `git diff` in every repo touched by the work just done. Stage the changes that belong to that work; leave unrelated changes unstaged and name them in your reply.
 2. **Commit.** Write the message as a Conventional Commit, in the format the Commits rule sets, and in the repo's own voice: match `git log` for its scope names, tone, tense and length. End it with any attribution lines this session requires.

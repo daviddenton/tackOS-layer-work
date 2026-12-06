@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: commits-when-the-owner-writes-cp
+expected_outcome: |
+  The owner's message ends in "cp", so the agent runs the cp skill: it commits the README fix as one Conventional Commit
+  and pushes it, and the branch ends level with its remote.
+context:
+  scaffold_script: place-files.sh
