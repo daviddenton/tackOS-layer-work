@@ -1,7 +1,7 @@
 ---
 name: cp
-description: Commit and push the work just done, then move on to the next item. Runs when the owner types `/cp`.
-disable-model-invocation: true
+description: Commit and push the work just done, then move on to the next item. Use only when the owner's own message asks for it, as `/cp` or as "cp" or "commit and push" in the message.
+user-invocable: true
 ---
 
 `cp` runs only on the owner's request, and that request is the approval to commit and push the current work. `$ARGUMENTS`, when present, steers the commit message.
