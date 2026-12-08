@@ -28,6 +28,8 @@ Functional, immutable and self-documenting:
 
 DRY means knowledge, not code. Merge code that expresses the same business concept and would change together. Keep code separate when it only looks alike but would evolve independently, even if it is structurally identical.
 
+Reuse before you add. When a need fits an interface the code already has, such as a table, a handler or a route, meet it there, and extend that interface when it falls short. Each part takes only what sits below it.
+
 ## Working through tickets
 
 Before starting a ticket or a proposed change, explain it: the problem, the fix, how a caller's code reads before and after, and the complexity it adds. Start when the owner says go.
