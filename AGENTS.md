@@ -40,6 +40,10 @@ Before starting a ticket or a proposed change, explain it: the problem, the fix,
 
 When a task ports features from another codebase, port each feature by default: take the good parts. Leave one out only when it conflicts with the target's principles or cannot be tested, and name the conflict.
 
+## Changelogs
+
+Each changelog entry is one short line that says what changed for its reader. Leave out the reasons, the sample code and the API detail.
+
 ## Commits
 
 Each commit waits for the owner's approval: `/cp`, or words that ask for a commit. A request to make a change does not approve its commit.
