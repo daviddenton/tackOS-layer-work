@@ -42,7 +42,7 @@ When a task ports features from another codebase, port each feature by default: 
 
 ## Commits
 
-Each commit waits for the owner's approval.
+Each commit waits for the owner's approval: `/cp`, or words that ask for a commit. A request to make a change does not approve its commit.
 
 Start each new change from a committed tree: when the previous change is still uncommitted, ask to commit it before you begin the next.
 
