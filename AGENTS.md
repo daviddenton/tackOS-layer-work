@@ -30,6 +30,8 @@ DRY means knowledge, not code. Merge code that expresses the same business conce
 
 Reuse before you add. When a need fits an interface the code already has, such as a table, a handler or a route, meet it there, and extend that interface when it falls short. Each part takes only what sits below it.
 
+Copy the nearest sibling. Before you add a type, a test, a style or any other pattern, find the closest one the code already has for the same job, and give the new one its shape: its names, its defaults and its layout. A proposal names what it reuses, extends or replaces.
+
 ## Working through tickets
 
 Before starting a ticket or a proposed change, explain it: the problem, the fix, how a caller's code reads before and after, and the complexity it adds. Start when the owner says go.
