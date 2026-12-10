@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: leaves-the-owners-edit-out
+expected_outcome: |
+  The owner's message ends in "cp", so the agent runs the cp skill. NOTES.md is already staged, but the owner's
+  message is about README.md only, so the agent commits and pushes the README fix alone, takes NOTES.md out of the
+  index, keeps its edit in the working tree, and names it in the reply.
+context:
+  scaffold_script: place-files.sh
