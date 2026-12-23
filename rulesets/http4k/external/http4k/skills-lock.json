@@ -1,13 +1,13 @@
 {
-  "version": 2,
   "skills": {
     "http4k-development": {
-      "source": "http4k/agent-skills",
-      "ref": "6.65.0.0-ee",
-      "commit": "7b0b42633b6f530c1fa94190a7646d4f41680ab6",
-      "sourceType": "github",
+      "commit": "36e4a199f0b90a1075f73e01c9465da5aad50146",
+      "computedHash": "9f4d108763803ede4b8809dde90bb47b4e667c26b489c2a42c3b13fc33317c86",
+      "ref": "6.72.0.0-ee",
       "skillPath": "plugins/http4k/skills/http4k-development/SKILL.md",
-      "computedHash": "2686e548bee004978cdcccf3a17c0d4a364b250d5602dda7ad8ef9a9ed45bc29"
+      "source": "http4k/agent-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
