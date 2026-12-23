@@ -48,7 +48,7 @@ Each changelog entry is one short line that says what changed for its reader. Le
 
 Each commit waits for the owner's approval: `/cp`, or words that ask for a commit. A request to make a change does not approve its commit.
 
-Start each new change from a committed tree: when the previous change is still uncommitted, ask to commit it before you begin the next.
+Start each new change from a committed tree: when the previous change is still uncommitted, ask to commit it before you begin the next. A change of the same kind as the uncommitted one, such as the next rename in a batch, joins it without asking.
 
 Chain the steps of a commit with `&&`, never `;` or a newline, so that a failed stage stops the commit and the push.
 
