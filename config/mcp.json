@@ -3,7 +3,8 @@
     "command": "npx",
     "args": [
       "@playwright/mcp@latest",
-      "--isolated"
+      "--isolated",
+      "--allow-unrestricted-file-access"
     ]
   }
 }
